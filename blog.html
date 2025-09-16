@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Starter Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+  <header id="header"></header>
+ 
+  <section class="hero">
+    <h2>Our Blog</h2>
+    <p>Read our latest articles and insights.</p>
+
+    <div class="blog-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+      
+   
+      <div class="card" style="color: black;background:#f9f9f9; padding:20px; border-radius:10px;">
+        <h3>Blog Post Title 1</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus vel sapien sit amet eros rutrum bibendum.</p>
+        <a href="#" style="color:#f4b400; text-decoration:none; font-weight:bold;">Read More →</a>
+      </div>
+
+      <div class="card" style="color: black;background:#f9f9f9; padding:20px; border-radius:10px;">
+        <h3>Blog Post Title 2</h3>
+        <p>Curabitur euismod nisi nec nisi dapibus, sit amet vestibulum eros sodales. Suspendisse potenti.</p>
+        <a href="#" style="color:#f4b400; text-decoration:none; font-weight:bold;">Read More →</a>
+      </div>
+
+      <div class="card" style="color: black;background:#f9f9f9; padding:20px; border-radius:10px;">
+        <h3>Blog Post Title 3</h3>
+        <p>Fusce in lorem et nulla dignissim tincidunt. Proin congue semper erat, eget viverra erat sollicitudin id.</p>
+        <a href="#" style="color:#f4b400; text-decoration:none; font-weight:bold;">Read More →</a>
+      </div>
+
+    </div>
+  </section>
+
+ 
+  <footer id="footer"></footer>
+
+
+  <script>
+    
+    function loadHTML(id, file) {
+      fetch(file)
+        .then(response => response.text())
+        .then(data => document.getElementById(id).innerHTML = data);
+    }
+    loadHTML("header", "header.html");
+    loadHTML("footer", "footer.html");
+
+    
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("active");
+    }
+  </script>
+
+</body>
+</html>

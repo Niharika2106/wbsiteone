@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Starter Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <header id="header"></header>
+
+  <section class="hero">
+    
+    <h2>About Us</h2>
+    <p>
+      Welcome to our website! We are dedicated to providing high-quality products and services
+      tailored to your needs. Our team works passionately to create designs and solutions that 
+      inspire and deliver value.
+    </p>
+    <p>
+      With years of experience in the industry, we pride ourselves on our commitment to excellence, 
+      innovation, and customer satisfaction. Whether you're looking for creative inspiration or 
+      professional solutions, we've got you covered.
+    </p>
+  </section>
+
+ 
+
+   <footer id="footer"></footer>
+
+  <!-- Scripts -->
+  <script>
+    // Load header and footer dynamically
+    function loadHTML(id, file) {
+      fetch(file)
+        .then(response => response.text())
+        .then(data => document.getElementById(id).innerHTML = data);
+    }
+    loadHTML("header", "header.html");
+    loadHTML("footer", "footer.html");
+
+    // Mobile menu toggle
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("active");
+    }
+  </script>
+
+
+</body>
+</html>

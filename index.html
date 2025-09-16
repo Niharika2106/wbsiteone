@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header id="header"></header>
+
+  <section class="hero">
+    <h2>Welcome to My Responsive Website</h2>
+    <p>This is a fully mobile-friendly starter template.</p>
+    <button>Learn More</button>
+  </section>
+ <footer id="footer"></footer>
+
+  <script>
+    // Load header and footer dynamically
+    function loadHTML(id, file) {
+      fetch(file)
+        .then(response => response.text())
+        .then(data => document.getElementById(id).innerHTML = data);
+    }
+    loadHTML("header", "header.html");
+    loadHTML("footer", "footer.html");
+
+    // Mobile menu toggle
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("active");
+    }
+  </script>
+ 
+
+ 
+
+</body>
+</html>
